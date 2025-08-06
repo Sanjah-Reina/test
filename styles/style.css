@@ -1,0 +1,388 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    font-size: 20px;
+}
+
+.logo{
+    font-size: 2rem;
+}
+.logo p{
+    font-size: 2.5rem;
+}
+.logo .red-text{
+    color: #AA1A1A;
+}
+
+.info{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.links{
+    display: flex;
+    gap: 1rem;
+}
+
+.links a{
+    color: black;
+}
+
+.info .links .active{
+    color:#AA1A1A;
+}
+
+.login-btn{
+    border-radius: 8px;
+    border:1px solid #AA1A1A;
+    padding: 8px 20px;
+    color: #AA1A1A;
+    background-color: white;
+}
+
+.signup-btn{
+    border-radius: 8px;
+    color: white;
+    border:1px solid #AA1A1A;
+    padding: 8px 20px;
+    background-color:#AA1A1A ;
+}
+
+@media (max-width:768px) {
+    
+    .logo p{
+    font-size: 2.5rem;
+    display: block;
+    
+    }
+    .links, .btn{
+    display: none;
+    } 
+    .img-cont{
+        display: block;
+        width: 5px;
+    }
+
+}
+@media (min-width:769px){
+    .img-cont{
+        display: none;
+        
+    }
+     .links, .btn{
+    display: block;
+    } 
+}
+
+
+
+
+
+
+
+
+
+
+.text-image{
+    display: flex;
+    padding: 2rem;
+    align-items: center;
+    grid-row: 1px;
+}
+
+.text-image .red-text{
+    color: #AA1A1A;
+}
+
+.first-text{
+    display: flex;
+    flex-direction:column  ;
+    flex: 1;
+   /* max-width: 500px;*/
+}
+
+.first-text h1{
+    /*display: flex;*/
+    font-size: 60px;
+    line-height: 60px;
+    padding-bottom: 35px;
+}
+
+.first-text p{
+    font-size: 15px;
+    line-height: 19px;
+    max-width: 600px;
+}
+
+.first-text img{
+    display: flex;
+    height: 30px;
+    width: 200px;
+    max-width: 100px;
+    line-height: 5px;
+    padding-top: 30px;
+}
+
+.image{
+    flex: 1;
+}
+
+.image img{
+    width: 100%;
+    height: 50%;
+    
+}
+
+.features{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 2000px;
+    background-color: #D9D9D963;
+}
+
+.features-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.features-text p{
+    align-items: center;
+    max-width: 600px;
+    color: #00000085;
+}
+
+.features-text .red-text{
+    color: #AA1A1A;
+}
+
+.features-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 3rem;
+    max-width: 1000px;
+    text-align: center;
+    padding: 1rem;
+}
+
+.red-text{
+    color: #AA1A1A;
+}
+
+.active{
+    color: #AA1A1A;
+}
+
+.grey{
+    color: #000000B2;
+}
+
+.features-cards .first-card img{
+    display: flex;
+    width: 40px;
+    height: 40px;
+    padding-bottom:20px ;
+    
+}
+
+.features-cards .first-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.4rem;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.features-cards .second-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:1.5rem;
+    padding-top: 45px;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.features-cards .third-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:1.5rem;
+    padding-top: 45px;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.features-cards .forth-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:1.5rem;
+    padding-top: 45px;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.features-cards .fifth-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:1.5rem;
+    padding-top: 45px;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.features-cards .sixth-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:1.5rem;
+    padding-top: 45px;
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1000px;
+    max-width: 250px;
+    line-height: 25px;
+}
+
+.assistant{
+    display: flex;
+    padding: 10rem;
+    align-items: center;
+    grid-row: 1px;
+    max-width: 1000px;
+    gap: 6rem;
+}
+
+.assistant-illustration{
+    flex: 1;
+}
+
+.assistant-illustration img{
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+}
+
+.assistant-text{
+    display: flex;
+    flex-direction:column  ;
+    flex: 1;
+    max-width: 1000px;
+}
+
+.assistant-text h1{
+    font-size: 40px;
+    line-height: 50px;
+}
+
+.assistant-text p{
+    font-size: 17px;
+    line-height: 23px;
+}
+
+.booking{
+    display: flex;
+    padding: 15rem;
+    align-items: center;
+    grid-row: 1px;
+    max-width: 1000px;
+    gap: 6rem;
+    background-color: #D9D9D963;
+}
+
+.booking-text{
+    display: flex;
+    flex-direction:column  ;
+    flex: 1;
+    max-width: 500px;
+}
+
+.booking-text h1{
+    font-size: 40px;
+    line-height: 50px;
+}
+
+.booking-text p{
+    font-size: 17px;
+    line-height: 23px;
+}
+
+.booking-illustration{
+    flex: 1;
+}
+
+.booking-illustration img{
+    width: 100%;
+    height: 50%;
+    max-width: 900px;
+}
+
+.enroll{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10rem;
+    text-align: center;
+    max-width: 1000px;
+}
+
+.enroll-text{
+    align-items: center;
+    justify-content: center;
+    line-height: 35px;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.enroll-text h1{
+    font-size: 40px;
+}
+
+.enroll-text p{
+    font-size: 15px;
+    max-width: 500px;
+}
+
+.create-now button{
+    background-color: #AA1A1A;
+    padding: 15px 25px;
+    color: white;
+    border-radius: 9px;
+    border: 1px solid #AA1A1A;
+    font-size: 25px;
+}
+
+
